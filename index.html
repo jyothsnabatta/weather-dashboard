@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="weather-app">
+    <h1>🌦️ Weather Dashboard</h1>
+
+```
+<div class="search-section">
+  <input type="text" id="city-input" placeholder="Enter city name">
+  <button id="search-btn">Get Weather</button>
+  <button id="unit-toggle">°C / °F</button>
+</div>
+
+<div id="recent-searches"></div>
+
+<div id="current-weather">
+  <!-- Lottie animation for weather icon -->
+  <lottie-player 
+    id="weather-icon"
+    src="https://assets9.lottiefiles.com/packages/lf20_j1adxtyb.json"  
+    background="transparent"  
+    speed="1"  
+    style="width: 150px; height: 150px;"  
+    loop  
+    autoplay>
+  </lottie-player>
+  <div id="weather-details"></div>
+</div>
+
+<div id="forecast"></div>
+```
+
+  </div>
+
+  <!-- Load Lottie animation script BEFORE your main script -->
+
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
